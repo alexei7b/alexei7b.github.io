@@ -48,3 +48,13 @@ form.addEventListener("submit", function (e) {
         });
 
 });
+
+
+const links = document.querySelectorAll('.promo__link');
+
+links.forEach(link => {
+    link.addEventListener('click', () => {
+        links.forEach(item => item.classList.remove('btn'));
+        link.classList.add('btn');
+    });
+});
